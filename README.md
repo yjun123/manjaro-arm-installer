@@ -21,6 +21,7 @@ This script is "interactive". Meaning that it asks you questions when run to cus
 * btrfs-progs (for btrfs filesystem support)
 * f2fs-tools (for f2fs filesystem support)
 * cryptsetup (for encryption support)
+* grub-efi-arm64 (only needed when script is run from other arcitectures than `aarch64`) (from AUR) (for `generic-efi` support)
 
 ## Installing and using from Manjaro (x64 and ARM) repositories:
 To use this script, please make sure that the following is correct:
@@ -59,6 +60,7 @@ sudo bash ./manjaro-arm-installer
 ## Supported Devices:
 * ClockworkPi DevTerm
 * Generic
+* Generic EFI
 * Beelink GT1 Ultimate
 * Odroid C4
 * Odroid C2
