@@ -51,7 +51,9 @@ Then use this to get it:
 git clone https://gitlab.manjaro.org/manjaro-arm/applications/manjaro-arm-installer
 cd manjaro-arm-installer
 chmod +x manjaro-arm-installer
-sudo bash ./manjaro-arm-installer
+sudo bash ./manjaro-arm-installer (Use Default stable branch)
+sudo bash ./manjaro-arm-installer arm-testing (Use testing branch)
+sudo bash ./manjaro-arm-installer arm-unstable (Use unstable branch)
 ```
 
 ## Known Issues:
@@ -78,7 +80,7 @@ sudo bash ./manjaro-arm-installer
 * Pinebook Pro
 * PineTab
 * Radxa Zero
-* Raspberry Pi 4/400/3+/3
+* Raspberry Pi 5/4's/3's/zero2w
 * Rock 3A (new)
 * Rock64
 * Rock Pi 4B
