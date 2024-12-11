@@ -80,7 +80,7 @@ sudo bash ./manjaro-arm-installer arm-unstable (Use unstable branch)
 * Pinebook Pro
 * PineTab
 * Radxa Zero
-* Raspberry Pi 5/4's/3's/zero2w
+* Raspberry Pi 5's/4's/3's/zero2w
 * Rock 3A (new)
 * Rock64
 * Rock Pi 4B
