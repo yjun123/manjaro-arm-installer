@@ -115,6 +115,8 @@ This script **should** be distro-agnostic, which means you can run the install s
 
 ### Known caveats
 
+Ubuntu does not list keymaps the same way Arch based systems, making the console keymap selection impossible. The installer will not fail - but your your system will have the default us console keymap.
+
 Ubuntu stores the qemu bin formats in `/usr/share/binfmts` under different names and this will make the script fail.
 
 **//UNTESTED:**
